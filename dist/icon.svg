@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- Faint radial purple glow behind the star -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#6058c0" stop-opacity="0.5"/>
+      <stop offset="45%"  stop-color="#3028a0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d0b14" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Star gradient: lighter at top-left, slightly deeper at bottom-right -->
+    <linearGradient id="star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#a8aaE8"/>
+      <stop offset="100%" stop-color="#7c80d0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background — squircle rounded rect -->
+  <rect width="512" height="512" fill="#0d0b14" rx="115"/>
+
+  <!-- Radial glow -->
+  <circle cx="256" cy="256" r="210" fill="url(#glow)"/>
+
+  <!-- ✦ four-pointed star — outer R=138, inner r≈20, fills ~54% of canvas width -->
+  <path
+    d="M256,118 L270,242 L394,256 L270,270 L256,394 L242,270 L118,256 L242,242 Z"
+    fill="url(#star)"
+  />
+</svg>
